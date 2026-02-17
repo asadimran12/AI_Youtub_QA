@@ -1,0 +1,7 @@
+streamlit==1.26.1
+langchain==1.2.10
+langchain-community==0.3.14
+python-dotenv==1.0.1
+together>=1.0.0
+faiss-cpu==1.7.4
+youtube-transcript-api==0.6.0
