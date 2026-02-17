@@ -1,13 +1,15 @@
 # Virtual Environments
 venv/
 venv_new/
+.env
 
 # Python cache
 __pycache__/
 *.pyc
 
-# Environment file
-.env
-
-# Vector DB
+# Vector DB (optional)
 vectorstores/
+
+# OS
+.DS_Store
+Thumbs.db
